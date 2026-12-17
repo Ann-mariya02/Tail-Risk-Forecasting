@@ -1,6 +1,6 @@
 # Tail-Risk Forecasting for a 60:40 Stock–Bond Portfolio
 
-**Question:** does a regime-aware Gaussian hidden Markov model (HMM) improve one-day-ahead Value-at-Risk and Expected Shortfall forecasts for a 60:40 SPY–IEF portfolio?
+**Question:** Does a regime-aware Gaussian hidden Markov model (HMM) improve one-day-ahead Value-at-Risk and Expected Shortfall forecasts for a 60:40 SPY–IEF portfolio?
 
 ## Method
 - 5,407 daily returns (February 2005 to August 2026), source: Stooq
